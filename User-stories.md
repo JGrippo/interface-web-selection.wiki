@@ -9,4 +9,5 @@ As a user I want to be able to:
 8. Search users by batch, name, location, or building.
 9. Search rooms by batch, user's name, location, building, room #.
 10. I want a button that will bring me to a page that displayed all the current staged changes.
-11. I want to be able to edit those changes and click a submit button.
+11. On the staged changes page I want to view the Information of the User (Gender, Name, Batch) with the corresponding staged room assignment ( Location, Building, Gender, Room #, Before assigned beds -> Predicted assigned beds).
+12. I want to be able to edit those changes and click a submit button.
